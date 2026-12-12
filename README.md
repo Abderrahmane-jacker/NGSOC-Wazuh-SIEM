@@ -9,7 +9,7 @@
 <!-- TODO: add your architecture diagram here -->
 
 <!-- ![Architecture](docs/screenshots/architecture-diagram.png) -->
-![Architecture](docs/screenshots/architecture-diagram.png)
+![Architecture](infrastructure/network-diagram.png)
 
 ## What this is
 
