@@ -38,6 +38,3 @@ rule.id: 5402
 - Wazuh detection isn't limited to network-layer signatures — it extends to OS-level credential theft via Sysmon telemetry correlation
 - The `sourceImage`/`targetImage` correlation pattern is a reusable detection technique for any LSASS-access tool, not just Mimikatz specifically
 
-## TODO (you need to do this)
-- Add Figures 22–25 from the report into `docs/screenshots/`.
-- Document the exact Wazuh rule ID that fires on this LSASS access pattern (the report shows the field correlation but not the specific custom rule ID — check your `local_rules.xml`).
