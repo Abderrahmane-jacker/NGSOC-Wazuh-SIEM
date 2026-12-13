@@ -16,6 +16,3 @@ pfSense hosts a dedicated alias table used by the Shuffle SOAR playbook for acti
 - **Populated by:** Shuffle workflow, via pfSense API call, on high-fidelity Wazuh/Suricata alerts
 - **Cleared by:** the "Unblock Gate" workflow, triggered by the one-click email action
 
-TODO (you need to do this):
-- Export your actual pfSense `config.xml` firewall alias/rule sections relevant to `SOAR_Blocklist` (Diagnostics > Backup & Restore, select only the Aliases/Firewall Rules sections) and add a sanitized version here — strip any real WAN IP, admin credentials, or VPN details before committing.
-- Document the exact firewall rule that references the `SOAR_Blocklist` alias to actually drop traffic (this isn't detailed in the report figures, only the resulting table).
